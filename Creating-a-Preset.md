@@ -64,5 +64,5 @@ END
 
 ## Further Assistance
 
-If you encounter any issues or have questions, feel free to create an issue on our [GitHub repository](https://github.com/LopeKinz/mouseflow_presets/issues). We are happy to help!
+If you encounter any issues or have questions, feel free to create an issue on our [GitHub repository](https://github.com/LopeKinz/Pinkys_AntiRecoil/issues). We are happy to help!
 
